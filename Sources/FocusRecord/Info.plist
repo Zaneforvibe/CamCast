@@ -3,11 +3,11 @@
 <plist version="1.0">
 <dict>
     <key>CFBundleIdentifier</key>
-    <string>com.zane.FocusRecord</string>
+    <string>com.zane.CamCast</string>
     <key>CFBundleName</key>
-    <string>FocusRecord</string>
+    <string>CamCast</string>
     <key>CFBundleExecutable</key>
-    <string>FocusRecord</string>
+    <string>CamCast</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>NSCameraUsageDescription</key>

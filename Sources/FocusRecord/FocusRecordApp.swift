@@ -7,13 +7,13 @@ struct FocusRecordApp: App {
     @StateObject private var recorder = ScreenRecorder()
 
     var body: some Scene {
-        WindowGroup("FocusRecord") {
+        WindowGroup("CamCast") {
             ControlPanelView(cameraController: cameraController, recorder: recorder)
                 .frame(width: 340)
         }
         .windowResizability(.contentSize)
 
-        MenuBarExtra("FocusRecord", systemImage: recorder.isRecording ? "record.circle.fill" : "video.circle") {
+        MenuBarExtra("CamCast", systemImage: recorder.isRecording ? "record.circle.fill" : "video.circle") {
             if recorder.isRecording {
                 Button("停止录制 (\(recorder.elapsedSeconds)s)") {
                     recorder.stopRecording()
@@ -31,7 +31,7 @@ struct FocusRecordApp: App {
                 NSWorkspace.shared.open(recorder.recordingsDirectory)
             }
             Divider()
-            Button("退出 FocusRecord") {
+            Button("退出 CamCast") {
                 NSApplication.shared.terminate(nil)
             }
         }
@@ -48,7 +48,7 @@ struct ControlPanelView: View {
                 Image(systemName: "record.circle.fill")
                     .font(.title2)
                     .foregroundStyle(recorder.isRecording ? .red : .accentColor)
-                Text("FocusRecord MVP")
+                Text("CamCast")
                     .font(.headline)
                 Spacer()
                 if recorder.isRecording {

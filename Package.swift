@@ -2,12 +2,12 @@
 import PackageDescription
 
 let package = Package(
-    name: "FocusRecord",
+    name: "CamCast",
     platforms: [
         .macOS(.v14)
     ],
     products: [
-        .executable(name: "FocusRecord", targets: ["FocusRecord"])
+        .executable(name: "CamCast", targets: ["FocusRecord"])
     ],
     targets: [
         .executableTarget(
