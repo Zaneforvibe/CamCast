@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>com.zane.FocusRecord</string>
+    <key>CFBundleName</key>
+    <string>FocusRecord</string>
+    <key>CFBundleExecutable</key>
+    <string>FocusRecord</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>NSCameraUsageDescription</key>
+    <string>FocusRecord 需要访问您的摄像头以在悬浮圆窗中录制口播画面。</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>FocusRecord 需要访问您的麦克风以录制解说声音。</string>
+</dict>
+</plist>
